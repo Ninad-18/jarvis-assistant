@@ -13,6 +13,8 @@ A Python-based voice assistant that performs a wide range of desktop automation 
 📴 Shutdown, restart, hibernate, or sleep system
 🖱️ Automate Chrome browsing
 🧮 Voice-based calculator
+
+
 🛠️ Technologies Used
 Python 3.8+
 speech_recognition
@@ -23,6 +25,8 @@ pywhatkit
 psutil
 screen_brightness_control
 requests
+
+
 📦 Installation
 Clone the repository:
 git clone https://github.com/Ninad-18/jarvis-assistant.git
