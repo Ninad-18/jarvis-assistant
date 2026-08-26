@@ -1,5 +1,6 @@
 
 '''
+# code to find pixel co-ordinates of your screen .
 import pyautogui 
 import time
 
