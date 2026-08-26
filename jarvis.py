@@ -1,4 +1,3 @@
-
 import pyttsx3
 import speech_recognition as sr
 import datetime
@@ -535,5 +534,3 @@ if __name__ == "__main__":
             speak("By what number do you want to decrease brightness")
             num = int(takeCommand())
             decrease_brightness(num)
-
-            
